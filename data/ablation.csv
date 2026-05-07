@@ -1,0 +1,6 @@
+id,transfer,mosaic,bifpn,deepsort,ped_ap,veh_ap,count_err
+Exp-1,False,False,False,False,72.5,85.6,7.2
+Exp-2,True,False,False,False,79.7,90.7,5.8
+Exp-3,True,True,False,False,80.4,91.0,5.1
+Exp-4,True,True,True,False,82.3,91.7,4.1
+Exp-5,True,True,True,True,82.3,91.7,2.2

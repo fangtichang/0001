@@ -1,0 +1,15 @@
+{
+  "ped_miss_total": 6,
+  "ped_dup_total": 1,
+  "veh_miss_total": 2,
+  "veh_dup_total": 0,
+  "ped_breakdown": {
+    "严重遮挡 (>70%)": 4,
+    "小尺度 (<30 px)": 1,
+    "边界瞬时进出": 1
+  },
+  "veh_breakdown": {
+    "长时停留超时": 1,
+    "前车完全遮挡": 1
+  }
+}

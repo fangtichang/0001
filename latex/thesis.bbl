@@ -1,0 +1,194 @@
+\begin{thebibliography}{10}
+
+\bibitem{krizhevsky2012imagenet}
+Alex Krizhevsky, Ilya Sutskever, and Geoffrey~E Hinton.
+\newblock Imagenet classification with deep convolutional neural networks.
+\newblock In {\em Advances in Neural Information Processing Systems}, pages
+  1097--1105, 2012.
+
+\bibitem{girshick2014rcnn}
+Ross Girshick, Jeff Donahue, Trevor Darrell, and Jitendra Malik.
+\newblock Rich feature hierarchies for accurate object detection and semantic
+  segmentation.
+\newblock In {\em Proc. IEEE CVPR}, pages 580--587, 2014.
+
+\bibitem{girshick2015fastrcnn}
+Ross Girshick.
+\newblock Fast {R-CNN}.
+\newblock In {\em Proc. IEEE ICCV}, pages 1440--1448, 2015.
+
+\bibitem{ren2017fasterrcnn}
+Shaoqing Ren, Kaiming He, Ross Girshick, and Jian Sun.
+\newblock Faster {R-CNN}: Towards real-time object detection with region
+  proposal networks.
+\newblock {\em IEEE Trans. Pattern Anal. Mach. Intell.}, 39(6):1137--1149,
+  2017.
+
+\bibitem{redmon2016yolo}
+Joseph Redmon, Santosh Divvala, Ross Girshick, and Ali Farhadi.
+\newblock You only look once: Unified, real-time object detection.
+\newblock In {\em Proc. IEEE CVPR}, pages 779--788, 2016.
+
+\bibitem{redmon2018yolov3}
+Joseph Redmon and Ali Farhadi.
+\newblock {YOLOv3}: An incremental improvement.
+\newblock {\em arXiv preprint arXiv:1804.02767}, 2018.
+
+\bibitem{bochkovskiy2020yolov4}
+Alexey Bochkovskiy, Chien-Yao Wang, and Hong-Yuan~Mark Liao.
+\newblock {YOLOv4}: Optimal speed and accuracy of object detection.
+\newblock {\em arXiv preprint arXiv:2004.10934}, 2020.
+
+\bibitem{liu2016ssd}
+Wei Liu, Dragomir Anguelov, Dumitru Erhan, Christian Szegedy, Scott Reed,
+  Cheng-Yang Fu, and Alexander~C Berg.
+\newblock {SSD}: Single shot multibox detector.
+\newblock In {\em Proc. ECCV}, pages 21--37, 2016.
+
+\bibitem{lin2017focal}
+Tsung-Yi Lin, Priya Goyal, Ross Girshick, Kaiming He, and Piotr Doll{\'a}r.
+\newblock Focal loss for dense object detection.
+\newblock In {\em Proc. IEEE ICCV}, pages 2980--2988, 2017.
+
+\bibitem{lin2014coco}
+Tsung-Yi Lin, Michael Maire, Serge Belongie, James Hays, Pietro Perona, Deva
+  Ramanan, Piotr Doll{\'a}r, and C~Lawrence Zitnick.
+\newblock {Microsoft COCO}: Common objects in context.
+\newblock In {\em Proc. ECCV}, pages 740--755, 2014.
+
+\bibitem{bewley2016sort}
+Alex Bewley, Zongyuan Ge, Lionel Ott, Fabio Ramos, and Ben Upcroft.
+\newblock Simple online and realtime tracking.
+\newblock In {\em Proc. IEEE ICIP}, pages 3464--3468, 2016.
+
+\bibitem{wojke2017deepsort}
+Nicolai Wojke, Alex Bewley, and Dietrich Paulus.
+\newblock Simple online and realtime tracking with a deep association metric.
+\newblock In {\em Proc. IEEE ICIP}, pages 3645--3649, 2017.
+
+\bibitem{zhang2022bytetrack}
+Yifu Zhang, Peize Sun, Yi~Jiang, et~al.
+\newblock {ByteTrack}: Multi-object tracking by associating every detection
+  box.
+\newblock In {\em Proc. ECCV}, pages 1--21, 2022.
+
+\bibitem{kalman1960new}
+Rudolph~Emil Kalman.
+\newblock A new approach to linear filtering and prediction problems.
+\newblock {\em Journal of Basic Engineering}, 82(1):35--45, 1960.
+
+\bibitem{stauffer1999bg}
+Chris Stauffer and W~Eric~L Grimson.
+\newblock Adaptive background mixture models for real-time tracking.
+\newblock In {\em Proc. IEEE CVPR}, pages 246--252, 1999.
+
+\bibitem{dalal2005hog}
+Navneet Dalal and Bill Triggs.
+\newblock Histograms of oriented gradients for human detection.
+\newblock In {\em Proc. IEEE CVPR}, pages 886--893, 2005.
+
+\bibitem{felzenszwalb2010dpm}
+Pedro~F Felzenszwalb, Ross~B Girshick, David McAllester, and Deva Ramanan.
+\newblock Object detection with discriminatively trained part-based models.
+\newblock {\em IEEE Trans. Pattern Anal. Mach. Intell.}, 32(9):1627--1645,
+  2010.
+
+\bibitem{carion2020detr}
+Nicolas Carion, Francisco Massa, Gabriel Synnaeve, Nicolas Usunier, Alexander
+  Kirillov, and Sergey Zagoruyko.
+\newblock End-to-end object detection with transformers.
+\newblock In {\em Proc. ECCV}, pages 213--229, 2020.
+
+\bibitem{zhang2023dino}
+Hao Zhang, Feng Li, Shilong Liu, et~al.
+\newblock {DINO}: {DETR} with improved denoising anchor boxes for end-to-end
+  object detection.
+\newblock In {\em Proc. ICLR}, 2023.
+
+\bibitem{zhang2016mcnn}
+Yingying Zhang, Desen Zhou, Siqin Chen, Shenghua Gao, and Yi~Ma.
+\newblock Single-image crowd counting via multi-column convolutional neural
+  network.
+\newblock In {\em Proc. IEEE CVPR}, pages 589--597, 2016.
+
+\bibitem{li2018csrnet}
+Yuhong Li, Xiaofan Zhang, and Deming Chen.
+\newblock {CSRNet}: Dilated convolutional neural networks for understanding the
+  highly congested scenes.
+\newblock In {\em Proc. IEEE CVPR}, pages 1091--1100, 2018.
+
+\bibitem{song2019highway}
+Hai Song, Hong Liang, Hong Li, Zhe Dai, and Xu~Yun.
+\newblock Vision-based vehicle detection and counting system using deep
+  learning in highway scenes.
+\newblock {\em European Transport Research Review}, 11(1):51, 2019.
+
+\bibitem{vu2025yolov9}
+T~C Vu, T~D Tran, T~V Nguyen, et~al.
+\newblock Vehicle detection, tracking and counting in traffic video streams
+  based on {YOLOv9} and {DeepSORT}.
+\newblock {\em Journal of Future Artificial Intelligence and Technology},
+  1(1):15--27, 2025.
+
+\bibitem{vikram2024its}
+A~Vikram, J~Akshya, S~Ahmad, et~al.
+\newblock Deep learning based vehicle detection and counting system for
+  intelligent transportation.
+\newblock {\em Computer Systems Science and Engineering}, 48(1):137--150, 2024.
+
+\bibitem{yu2021crowdcounting}
+余鹰, 朱慧琳, 钱进, 潘诚, and 苗夺谦.
+\newblock 基于深度学习的人群计数研究综述.
+\newblock {\em 计算机研究与发展}, 58(12):2709--2724, 2021.
+
+\bibitem{chen2023occlusion}
+W~Chen, Y~Zhu, Z~Tian, et~al.
+\newblock Occlusion and multi-scale pedestrian detection: A review.
+\newblock {\em Array}, 19:100318, 2023.
+
+\bibitem{paszke2019pytorch}
+Adam Paszke, Sam Gross, Francisco Massa, et~al.
+\newblock {PyTorch}: An imperative style, high-performance deep learning
+  library.
+\newblock In {\em Advances in Neural Information Processing Systems},
+  volume~32, pages 8024--8035, 2019.
+
+\bibitem{bradski2000opencv}
+Gary Bradski.
+\newblock The {OpenCV} library.
+\newblock {\em Dr. Dobb's Journal of Software Tools}, 25(11):120--125, 2000.
+
+\bibitem{he2016resnet}
+Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun.
+\newblock Deep residual learning for image recognition.
+\newblock In {\em Proc. IEEE CVPR}, pages 770--778, 2016.
+
+\bibitem{ioffe2015bn}
+Sergey Ioffe and Christian Szegedy.
+\newblock Batch normalization: Accelerating deep network training by reducing
+  internal covariate shift.
+\newblock In {\em Proc. ICML}, pages 448--456, 2015.
+
+\bibitem{lin2017fpn}
+Tsung-Yi Lin, Piotr Doll{\'a}r, Ross Girshick, Kaiming He, Bharath Hariharan,
+  and Serge Belongie.
+\newblock Feature pyramid networks for object detection.
+\newblock In {\em Proc. IEEE CVPR}, pages 2117--2125, 2017.
+
+\bibitem{liu2018panet}
+Shu Liu, Lu~Qi, Haifang Qin, Jianping Shi, and Jiaya Jia.
+\newblock Path aggregation network for instance segmentation.
+\newblock In {\em Proc. IEEE CVPR}, pages 8759--8768, 2018.
+
+\bibitem{tan2020efficientdet}
+Mingxing Tan, Ruoming Pang, and Quoc~V Le.
+\newblock {EfficientDet}: Scalable and efficient object detection.
+\newblock In {\em Proc. IEEE CVPR}, pages 10781--10790, 2020.
+
+\bibitem{geiger2012kitti}
+Andreas Geiger, Philip Lenz, and Raquel Urtasun.
+\newblock Are we ready for autonomous driving? the {KITTI} vision benchmark
+  suite.
+\newblock In {\em Proc. IEEE CVPR}, pages 3354--3361, 2012.
+
+\end{thebibliography}

@@ -1,0 +1,20 @@
+\addvspace {10.0pt}
+\addvspace {10.0pt}
+\addvspace {10.0pt}
+\contentsline {figure}{\numberline {3.1}{\ignorespaces 双向特征金字塔（BiFPN 风格）改进结构示意图}}{11}{figure.caption.5}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces 训练损失与验证集 mAP 曲线（第 10 个 epoch 解冻骨干）}}{12}{figure.caption.7}%
+\addvspace {10.0pt}
+\contentsline {figure}{\numberline {4.1}{\ignorespaces 本文方法的检测置信度与 IoU 分布}}{17}{figure.caption.9}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces KITTI 测试集上 Precision-Recall 曲线对比}}{17}{figure.caption.10}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces KITTI 测试集上各方法 AP 与 mAP 柱状对比}}{18}{figure.caption.12}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces 五段评估视频上的逐帧累计计数曲线（实线为真值，虚线为预测）}}{19}{figure.caption.14}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces 多目标跟踪误差分解（FP+FN+IDs）与 MOTA 对比}}{20}{figure.caption.16}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces 系统各模块时延占比及具体数值（含标准差）}}{21}{figure.caption.18}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces 消融实验：检测 AP 与计数误差变化}}{22}{figure.caption.20}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces NMS IoU 阈值对检测精度的影响（KITTI 测试集）}}{23}{figure.caption.21}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces 置信度阈值对 Precision-Recall 与 F1 分数的影响}}{23}{figure.caption.22}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces 虚拟计数线位置对计数误差的影响}}{24}{figure.caption.23}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces 输入分辨率对精度（蓝）与帧率（红）的影响}}{25}{figure.caption.25}%
+\contentsline {figure}{\numberline {4.12}{\ignorespaces 行人与车辆漏计原因构成（5 段视频累计）}}{25}{figure.caption.26}%
+\addvspace {10.0pt}
+\addvspace {10.0pt}
